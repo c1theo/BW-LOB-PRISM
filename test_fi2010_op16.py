@@ -10,7 +10,7 @@ Checks:
 5. Shuffled-label null control proving zero target leakage in causal feature pipeline.
 6. Exact offline replay parity (< 1e-5 drift) of ALL 6 models x 4 horizons, Mondrian Conformal 90%
    coverage/singleton rates, 200-block Wilcoxon p-values, and McNemar p-values from saved replay NPZ.
-7. Zero em dashes (U+2014) and zero Opal/legacy brand/secret/TabPFN-v2.5 leaks across all deliverables.
+7. Zero em/en dashes (U+2014, U+2013) and zero hardcoded secret/local-path leaks across all deliverables.
 """
 from __future__ import annotations
 
