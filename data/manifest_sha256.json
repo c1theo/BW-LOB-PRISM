@@ -1,0 +1,93 @@
+{
+  "dataset": "FI-2010 Nasdaq Nordic Limit Order Book (NoAuction_Zscore, CF_7..CF_9)",
+  "files": {
+    "train_cf7": {
+      "path": "data\\NoAuction_Zscore_Training\\Train_Dst_NoAuction_ZScore_CF_7.txt",
+      "bytes": 607324298,
+      "sha256": "0d2839ff7575f0910a03fd782edc6b3a561d544b07cf2329ebe7f33c8affe6c6"
+    },
+    "test_cf7": {
+      "path": "data\\NoAuction_Zscore_Testing\\Test_Dst_NoAuction_ZScore_CF_7.txt",
+      "bytes": 132259850,
+      "sha256": "96ee1a73a581edfa46ffcbdbd41104746664cb4fc112ac841344f5c78ebab492"
+    },
+    "test_cf8": {
+      "path": "data\\NoAuction_Zscore_Testing\\Test_Dst_NoAuction_ZScore_CF_8.txt",
+      "bytes": 124378346,
+      "sha256": "7a4b787876a667aeaf50dae37f144eff3b42c9307f2f5af8d7cdbfd630c4c8a0"
+    },
+    "test_cf9": {
+      "path": "data\\NoAuction_Zscore_Testing\\Test_Dst_NoAuction_ZScore_CF_9.txt",
+      "bytes": 76138106,
+      "sha256": "b90a4aa63010662c89003134f0dbaa08c7ee14d36433073eb335d5478fb0a4e9"
+    }
+  },
+  "counts": {
+    "train_days_1_7": 254750,
+    "test_day_8": 55478,
+    "test_day_9": 52172,
+    "test_day_10": 31937,
+    "test_total": 139587,
+    "total_noauction_snapshots": 394337
+  },
+  "class_balance_k10": {
+    "train_down_stat_up": [
+      50281,
+      154207,
+      50262
+    ],
+    "test_down_stat_up": [
+      19782,
+      98638,
+      21167
+    ]
+  },
+  "class_balance_k20": {
+    "train_down_stat_up": [
+      64279,
+      125862,
+      64609
+    ],
+    "test_down_stat_up": [
+      25499,
+      86618,
+      27470
+    ]
+  },
+  "class_balance_k30": {
+    "train_down_stat_up": [
+      73702,
+      106493,
+      74555
+    ],
+    "test_down_stat_up": [
+      29328,
+      78318,
+      31941
+    ]
+  },
+  "class_balance_k50": {
+    "train_down_stat_up": [
+      86471,
+      80674,
+      87605
+    ],
+    "test_down_stat_up": [
+      35113,
+      66007,
+      38467
+    ]
+  },
+  "class_balance_k100": {
+    "train_down_stat_up": [
+      101846,
+      49437,
+      103467
+    ],
+    "test_down_stat_up": [
+      43551,
+      48060,
+      47976
+    ]
+  }
+}

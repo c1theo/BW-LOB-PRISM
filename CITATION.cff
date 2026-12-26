@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use BW-LOB-PRISM or its FI-2010 verification suite, please cite this work."
+title: "BW-LOB-PRISM: Exact Z2 Bid-Ask Equivariant World-Models with Selective Conformal Risk Gating for High-Frequency Limit Order Book Forecasting"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+date-released: 2026-12-26
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-LOB-PRISM"
