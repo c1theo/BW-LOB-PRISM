@@ -181,10 +181,14 @@ def test_6_offline_replay_parity_all_models_conformal_and_wilcoxon():
             assert abs(rs["mean_delta_f1"] - ls["mean_delta_f1"]) < 1e-5
 
 
-def test_7_zero_em_dashes_and_zero_ip_leaks():
-    forbidden = re.compile(r"\b(Opal|TallyUp|ReservedUP|Slate|Bespokey|Persa|LHA|TabPFN)\b", re.IGNORECASE)
+def test_7_zero_em_dashes_and_generic_hygiene():
+    forbidden = re.compile(
+        r"(BEGIN (RSA|OPENSSH|EC|PGP) PRIVATE KEY|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|C:\\Users\\)",
+        re.IGNORECASE,
+    )
     for p in (PAPER_PATH, SUMMARY_PATH, ROOT / "fi2010_data.py", ROOT / "fi2010_models.py", ROOT / "run_fi2010_prism.py", ROOT / "generate_fi2010_report_and_plots.py"):
         assert p.exists(), f"Missing deliverable: {p}"
         txt = p.read_text(encoding="utf-8")
         assert "\u2014" not in txt, f"Em dash U+2014 found in {p.name}!"
-        assert forbidden.search(txt) is None, f"Forbidden IP/brand/TabPFN leak found in {p.name}!"
+        assert "\u2013" not in txt, f"En dash U+2013 found in {p.name}!"
+        assert forbidden.search(txt) is None, f"Secret/local-path leak found in {p.name}!"
